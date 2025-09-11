@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Scientific Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="calculator">
+    <div class="top-bar">
+      <button id="mode-toggle">Scientific Mode 🔬</button>
+      <button id="theme-toggle">🌗</button>
+    </div>
+
+    <div class="display" id="display">0</div>
+
+    <div class="buttons" id="normal-buttons">
+      <!-- Normal Calculator Buttons -->
+      <button class="btn" data-action="clear">C</button>
+      <button class="btn" data-action="delete">⌫</button>
+      <button class="btn" data-value="%">%</button>
+      <button class="btn" data-value="/">÷</button>
+
+      <button class="btn" data-value="7">7</button>
+      <button class="btn" data-value="8">8</button>
+      <button class="btn" data-value="9">9</button>
+      <button class="btn" data-value="*">×</button>
+
+      <button class="btn" data-value="4">4</button>
+      <button class="btn" data-value="5">5</button>
+      <button class="btn" data-value="6">6</button>
+      <button class="btn" data-value="-">−</button>
+
+      <button class="btn" data-value="1">1</button>
+      <button class="btn" data-value="2">2</button>
+      <button class="btn" data-value="3">3</button>
+      <button class="btn" data-value="+">+</button>
+
+      <button class="btn" data-value="0">0</button>
+      <button class="btn" data-value=".">.</button>
+      <button class="btn" data-action="sqrt">√</button>
+      <button class="btn" data-action="calculate">=</button>
+    </div>
+
+    <div class="buttons scientific" id="scientific-buttons" style="display: none;">
+      <!-- Scientific Functions -->
+      <button class="btn" data-action="sin">sin</button>
+      <button class="btn" data-action="cos">cos</button>
+      <button class="btn" data-action="tan">tan</button>
+      <button class="btn" data-action="log">log</button>
+      <button class="btn" data-action="ln">ln</button>
+      <button class="btn" data-action="square">x²</button>
+      <button class="btn" data-action="inverse">1/x</button>
+      <button class="btn" data-value="Math.PI">π</button>
+      <button class="btn" data-value="Math.E">e</button>
+
+      <!-- Memory Functions -->
+      <button class="btn" data-action="mc">MC</button>
+      <button class="btn" data-action="mr">MR</button>
+      <button class="btn" data-action="mplus">M+</button>
+      <button class="btn" data-action="mminus">M−</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
